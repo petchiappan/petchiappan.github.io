@@ -15,6 +15,11 @@
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://petchiappan.github.io/" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230284c7'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='26' font-weight='700' fill='white'%3EPM%3C/text%3E%3C/svg%3E"
+  />
 
   <!-- Prevent theme flash before Tailwind loads -->
   <script>
@@ -250,11 +255,11 @@
           <p class="font-mono text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">GitHub Portfolio</p>
           <h2 class="mt-1 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Featured Projects</h2>
           <p class="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-400 sm:text-base">
-            Selected public repositories spanning deterministic-first AI pipelines, autonomous security agents, multi-agent CRM orchestration, and interactive analytics.
+            Selected public repositories spanning clinical AI decision-support, deterministic-first enrichment pipelines, autonomous security agents, multi-agent CRM orchestration, and interactive analytics.
           </p>
         </div>
         <p id="projects-count" class="font-mono text-xs text-slate-500 dark:text-slate-400">
-          Showing 5 of 5 projects
+          Showing 6 of 6 projects
         </p>
       </div>
 
@@ -296,25 +301,81 @@
 
       <!-- Projects Grid -->
       <div class="mt-8 grid gap-6 md:grid-cols-2">
-        <!-- Project 1: leads-enrichment -->
+        <!-- Project 1: sahayak-health-ai -->
         <article
           data-categories="ai backend"
-          class="project-card portfolio-card flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-sky-500/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-sky-400/50 md:col-span-2"
+          class="project-card portfolio-card flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-sky-500/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-sky-400/50"
         >
           <div>
-            <div class="flex flex-wrap items-start justify-between gap-3">
-              <div>
-                <div class="flex items-center gap-2">
-                  <span class="rounded-md bg-sky-50 px-2 py-0.5 font-mono text-xs font-medium text-sky-700 dark:bg-sky-500/10 dark:text-sky-300">
-                    Python &middot; 77%
-                  </span>
-                  <span class="rounded-md bg-emerald-50 px-2 py-0.5 font-mono text-xs font-medium text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
-                    Flagship Architecture
-                  </span>
-                </div>
-                <h3 class="mt-2.5 text-xl font-bold text-slate-900 dark:text-white">
-                  leads-enrichment &mdash; Hybrid Resilience B2B Pipeline
-                </h3>
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded-md bg-sky-50 px-2 py-0.5 font-mono text-xs font-medium text-sky-700 dark:bg-sky-500/10 dark:text-sky-300">
+                  Python &middot; Google ADK
+                </span>
+                <span class="rounded-md bg-emerald-50 px-2 py-0.5 font-mono text-xs font-medium text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
+                  Safety-Critical AI
+                </span>
+              </div>
+              <a
+                href="https://github.com/petchiappan/sahayak-health-ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:border-sky-500 hover:text-sky-600 dark:border-slate-700 dark:text-slate-200 dark:hover:border-sky-400 dark:hover:text-sky-400"
+              >
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                </svg>
+                GitHub Repo
+              </a>
+            </div>
+
+            <h3 class="mt-3 text-lg font-bold text-slate-900 dark:text-white">
+              sahayak-health-ai &mdash; ASHA Clinical Triage Assistant
+            </h3>
+
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+              Two-phase 6-agent clinical decision-support workflow built with Google ADK for rural ASHA/ANM health
+              workers, triaging symptom reports into <code>WAIT</code>, <code>DOCTOR</code>, or <code>ER</code> actions
+              under asymmetric ACS field-triage risk standards.
+            </p>
+
+            <ul class="mt-3 space-y-1.5 text-xs text-slate-600 dark:text-slate-400">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"></span>
+                <span>4 <code>FunctionTool</code>s (SQLite case memory RAG, India NEWS2 vitals, vitals parser, drug safety) + deterministic escalation floor &amp; 7-code safety audit</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"></span>
+                <span>FastAPI + SSE streaming UI &amp; trust dashboard; achieved 100% ER recall (16/16) &amp; 2% under-triage across 50 locked cases</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-5 flex flex-wrap gap-1.5 border-t border-slate-100 pt-4 dark:border-slate-800">
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Google ADK</span>
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Gemini / LiteLLM</span>
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Ollama</span>
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">FastAPI + SSE</span>
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">SQLite RAG</span>
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">scikit-learn</span>
+            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Pytest</span>
+          </div>
+        </article>
+
+        <!-- Project 2: leads-enrichment -->
+        <article
+          data-categories="ai backend"
+          class="project-card portfolio-card flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:border-sky-500/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-sky-400/50"
+        >
+          <div>
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded-md bg-sky-50 px-2 py-0.5 font-mono text-xs font-medium text-sky-700 dark:bg-sky-500/10 dark:text-sky-300">
+                  Python &middot; 77%
+                </span>
+                <span class="rounded-md bg-emerald-50 px-2 py-0.5 font-mono text-xs font-medium text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
+                  Flagship Architecture
+                </span>
               </div>
               <a
                 href="https://github.com/petchiappan/leads-enrichment"
@@ -329,17 +390,21 @@
               </a>
             </div>
 
-            <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            <h3 class="mt-3 text-lg font-bold text-slate-900 dark:text-white">
+              leads-enrichment &mdash; Hybrid Resilience B2B Pipeline
+            </h3>
+
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
               Deterministic-first B2B lead enrichment platform built to minimize LLM cost and hallucination. Queries structured APIs (Clearbit, Lusha, Hunter, Google News) first and routes only unresolved gaps to an async OpenAI GPT-4o / GPT-4o-mini agent with field-level provenance tracking.
             </p>
 
-            <ul class="mt-4 grid gap-2 text-xs text-slate-600 dark:text-slate-400 sm:grid-cols-2">
+            <ul class="mt-3 space-y-1.5 text-xs text-slate-600 dark:text-slate-400">
               <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"></span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"></span>
                 <span>Pydantic v2 guardrails, PII redaction, and human-in-the-loop review queue via SSR Admin UI &amp; WebSockets</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"></span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-500"></span>
                 <span>DB-backed prompt versioning with TTL cache &amp; rollback, Prometheus <code>/metrics</code>, 128 Pytest tests &amp; CI quality gates</span>
               </li>
             </ul>
@@ -351,7 +416,6 @@
             <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Celery &amp; Redis</span>
             <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">PostgreSQL + pgvector</span>
             <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">OpenAI API</span>
-            <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">SQLAlchemy &amp; Alembic</span>
             <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Prometheus</span>
             <span class="rounded-md bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">GitHub Actions</span>
           </div>
@@ -711,7 +775,8 @@
             <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">LangChain</span>
             <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">Ollama (Local LLMs)</span>
             <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">Prism PHP</span>
-            <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">Google ADK</span>
+            <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">Google ADK &amp; GenAI</span>
+            <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">LiteLLM</span>
             <span class="rounded-lg bg-sky-50 px-2.5 py-1 font-mono text-xs font-medium text-sky-800 dark:bg-sky-500/10 dark:text-sky-300">MCP</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">RAG</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Prompt Engineering</span>
@@ -737,6 +802,7 @@
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">MongoDB</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Redis</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Amazon OpenSearch</span>
+            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">SQLite</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Oracle</span>
           </div>
         </div>
@@ -752,7 +818,7 @@
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Celery</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">SQLAlchemy &amp; Alembic</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Pydantic v2</span>
-            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">REST APIs &amp; WebSockets</span>
+            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">REST APIs, WebSockets &amp; SSE</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Microservices</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">OAuth 2.0 / OIDC / JWT / SSO / MSAL</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">React.js</span>
@@ -773,7 +839,9 @@
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Apache Airflow</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Pandas</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Streamlit</span>
-            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Matplotlib</span>
+            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Matplotlib &amp; Seaborn</span>
+            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">scikit-learn</span>
+            <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">Hugging Face Datasets</span>
             <span class="rounded-lg bg-slate-100 px-2.5 py-1 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">SQL</span>
           </div>
         </div>
