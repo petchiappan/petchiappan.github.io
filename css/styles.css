@@ -1,0 +1,93 @@
+/* Base theme tokens and custom styles complementing Tailwind CSS */
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-subtle: #e2e8f0;
+  --accent-primary: #0284c7;
+  --accent-glow: rgba(14, 165, 233, 0.12);
+}
+
+html.dark {
+  --bg-page: #0b1120;
+  --bg-surface: #111827;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-subtle: #1e293b;
+  --accent-primary: #38bdf8;
+  --accent-glow: rgba(56, 189, 248, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.25rem;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Subtle ambient background mesh */
+.hero-backdrop {
+  background-image:
+    radial-gradient(ellipse 70% 50% at 50% -10%, var(--accent-glow), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 85% 20%, rgba(99, 102, 241, 0.08), transparent 65%);
+}
+
+/* Glassmorphism navbar */
+.glass-nav {
+  background-color: rgba(248, 250, 252, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html.dark .glass-nav {
+  background-color: rgba(11, 17, 32, 0.82);
+}
+
+/* Card hover lift */
+.portfolio-card {
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Filter state utility */
+.project-card[hidden] {
+  display: none;
+}
+
+/* Active navigation link highlight */
+.nav-link[data-active="true"] {
+  color: var(--accent-primary);
+}
+
+/* Accessible focus outlines */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .portfolio-card,
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
